@@ -1,4 +1,4 @@
-import { User, MapPin, Briefcase } from "lucide-react";
+import {  MapPin, Briefcase } from "lucide-react";
 import SectionHeading, { AnimatedSection } from "../components/ui";
 import { personalInfo } from "../data/portfolio";
 import profile from "../assets/4K0A1403__01.jpg"
