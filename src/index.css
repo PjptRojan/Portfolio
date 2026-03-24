@@ -1,5 +1,7 @@
 @import "tailwindcss";
 
+@custom-variant light (&:where(.light, .light *));
+
 @theme {
   --font-sans: "Inter", system-ui, -apple-system, sans-serif;
   --font-mono: "Fira Code", ui-monospace, monospace;
@@ -47,7 +49,7 @@ body {
 
 /* Light theme */
 body.light {
-  @apply bg-surface-50 text-surface-800;
+  @apply bg-surface-50 text-surface-900;
 }
 
 /* Scrollbar */

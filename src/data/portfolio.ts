@@ -30,7 +30,7 @@ export interface SocialLink {
 export const personalInfo = {
   name: "Rojan Prajapati",
   role: "Front-end Developer",
-  tagline: "React / Next.js Developer",
+  tagline: "React / Next.js",
   email: "prajapati.rojan101@gmail.com",
   phone: "+977-9863643465",
   location: "Bhaktapur, Nepal",
